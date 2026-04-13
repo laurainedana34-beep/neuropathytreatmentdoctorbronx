@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Neuropathy Treatment Doctor Bronx – Top Pain Control Clinic offering Nerve Stimulation Therapy, Nerve Regeneration Treatment, and Comprehensive Nerve Care in Bronx, NY.">
+<title>Neuropathy Treatment Doctor Bronx | Top Pain Control Clinic</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f9f9f9; color: #1a1a1a; font-size: 16px; line-height: 1.75; }
+  a { color: #0000EE; text-decoration: underline; }
+  a:hover { color: #0000aa; }
+
+  /* HEADER */
+  header { background: #fff; border-bottom: 2px solid #dce6f0; position: sticky; top: 0; z-index: 999; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); }
+  header img { height: 60px; width: auto; }
+  nav { display: flex; flex-wrap: wrap; gap: 18px; }
+  nav a { font-size: 14px; font-weight: 600; color: #0000EE; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+
+  /* HERO */
+  .hero { background: linear-gradient(135deg, #e8f0fe 0%, #f0f7ff 100%); padding: 64px 24px 48px; text-align: center; border-bottom: 1px solid #d0e4f7; }
+  .hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); color: #0b2d6e; font-weight: 800; margin-bottom: 16px; }
+  .hero p { font-size: 1.1rem; max-width: 720px; margin: 0 auto 28px; color: #333; }
+  .cta-btn { display: inline-block; background: #0b2d6e; color: #fff; padding: 14px 34px; border-radius: 6px; font-size: 1rem; font-weight: 700; text-decoration: none; margin: 6px 8px; transition: background 0.2s; }
+  .cta-btn:hover { background: #1a4db5; color: #fff; }
+  .cta-btn.outline { background: transparent; border: 2px solid #0b2d6e; color: #0b2d6e; }
+  .cta-btn.outline:hover { background: #0b2d6e; color: #fff; }
+
+  /* SECTIONS */
+  section { padding: 56px 24px; max-width: 960px; margin: 0 auto; }
+  section + section { border-top: 1px solid #e0e8f4; }
+  h2 { font-size: clamp(1.4rem, 3vw, 2rem); color: #0b2d6e; font-weight: 700; margin-bottom: 18px; }
+  h3 { font-size: 1.15rem; color: #1a3a6e; font-weight: 700; margin: 22px 0 8px; }
+  p { margin-bottom: 16px; }
+
+  /* SERVICES GRID */
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; margin-top: 24px; }
+  .service-card { background: #fff; border: 1px solid #d0e4f7; border-radius: 10px; padding: 22px 20px; box-shadow: 0 2px 8px rgba(11,45,110,0.06); }
+  .service-card h3 { margin-top: 0; font-size: 1rem; color: #0b2d6e; }
+  .service-card p { font-size: 0.93rem; color: #444; margin-bottom: 0; }
+
+  /* BULLET LIST */
+  ul.styled { list-style: none; padding: 0; margin: 12px 0 16px; }
+  ul.styled li { padding: 6px 0 6px 26px; position: relative; font-size: 0.97rem; }
+  ul.styled li::before { content: "✔"; position: absolute; left: 0; color: #0b5ac4; font-weight: bold; }
+
+  /* WHY CHOOSE */
+  .why-box { background: #fff; border-left: 5px solid #0b2d6e; border-radius: 0 10px 10px 0; padding: 24px 28px; margin-top: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+
+  /* MAP + INFO */
+  .location-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 20px; align-items: start; }
+  @media (max-width: 640px) { .location-wrap { grid-template-columns: 1fr; } }
+  .location-wrap iframe { width: 100%; height: 320px; border: 0; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+  .contact-info p { margin-bottom: 10px; font-size: 0.97rem; }
+  .contact-info strong { color: #0b2d6e; }
+
+  /* BLOG EMBED */
+  .blog-embed { margin-top: 20px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+  .blog-embed iframe { display: block; width: 100%; height: 600px; border: none; }
+
+  /* CLOSING CTA */
+  .cta-section { background: linear-gradient(135deg, #0b2d6e, #1a4db5); color: #fff; text-align: center; padding: 56px 24px; }
+  .cta-section h2 { color: #fff; }
+  .cta-section p { color: #cde; max-width: 640px; margin: 0 auto 28px; }
+  .cta-section .cta-btn { background: #fff; color: #0b2d6e; }
+  .cta-section .cta-btn:hover { background: #e0eaff; }
+  .cta-section .cta-btn.outline { border-color: #fff; color: #fff; background: transparent; }
+  .cta-section .cta-btn.outline:hover { background: rgba(255,255,255,0.15); }
+
+  /* QUESTION CLOSER */
+  .closer { background: #eef4ff; border-left: 4px solid #0b2d6e; padding: 18px 24px; border-radius: 0 8px 8px 0; font-size: 1.05rem; font-weight: 600; color: #0b2d6e; margin-top: 24px; }
+
+  /* FOOTER */
+  footer { background: #0b2d6e; color: #cde; text-align: center; padding: 24px; font-size: 0.88rem; }
+  footer a { color: #9cc4ff; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a href="https://www.neuroinjuryspecialists.com/nerve-pain/neuropathy" target="_blank">
+    <img src="https://www.neuroinjuryspecialists.com/wp-content/themes/NeuroSurgery/images/logo.png" alt="Neuropathy Treatment Doctor Bronx Logo">
+  </a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#why-us">Why Us</a>
+    <a href="#location">Location</a>
+    <a href="#blog">Blog</a>
+    <a href="tel:7185504871">📞 718-550-4871</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Bronx's Top Pain Control Clinic for Neuropathy Treatment</h1>
+  <p>You deserve to live without nerve pain. At <strong>Neuropathy Treatment Doctor Bronx</strong>, we deliver advanced nerve healing, sensory nerve restoration, and chronic nerve pain solutions — right here in the Bronx, NY.</p>
+  <a href="tel:7185504871" class="cta-btn">📞 Call 718-550-4871</a>
+  <a href="https://www.neuroinjuryspecialists.com/nerve-pain/neuropathy" class="cta-btn outline" target="_blank">Book Online</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>Understanding Neuropathy — And Why You Need Expert Care</h2>
+  <p>Neuropathy is more than just an inconvenience. It steals your ability to walk comfortably, sleep soundly, and enjoy everyday life. If you feel tingling feet, numbness in your legs, or a burning sensation that won't go away, your peripheral nerves are sending you a distress signal.</p>
+  <p>At our <strong>Best Pain Control Clinic</strong> in the Bronx, we don't just treat symptoms — we target the root cause. Our <a href="https://www.neuroinjuryspecialists.com/nerve-pain/neuropathy" target="_blank">peripheral nerve management</a> programs are designed to restore your nerve function, improve your mobility, and give you your life back.</p>
+  <p>Whether you're dealing with diabetic neuropathy, chemotherapy-induced nerve damage, or idiopathic peripheral nerve conditions, our team provides <strong>comprehensive nerve care</strong> personalized to your unique needs.</p>
+
+  <ul class="styled">
+    <li>Tingling feet relief through targeted nerve therapy</li>
+    <li>Numbness in legs care with advanced diagnostics</li>
+    <li>Burning sensation treatment using proven clinical protocols</li>
+    <li>Chronic neuropathy relief with long-lasting outcomes</li>
+    <li>Nerve function recovery programs tailored to your condition</li>
+  </ul>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Our Comprehensive Nerve Care Services</h2>
+  <p>As your dedicated <strong>foot neuropathy specialist</strong> and nerve health partner in the Bronx, we offer a full spectrum of treatments designed to heal, restore, and protect your nervous system.</p>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <h3>⚡ Nerve Stimulation Therapy</h3>
+      <p>We use targeted electrical stimulation to re-activate dormant nerve pathways, reducing pain signals and accelerating nerve function recovery.</p>
+    </div>
+    <div class="service-card">
+      <h3>🔬 Nerve Regeneration Treatment</h3>
+      <p>Our regenerative protocols support your body's natural healing process to rebuild damaged nerve fibers for long-term chronic neuropathy relief.</p>
+    </div>
+    <div class="service-card">
+      <h3>🦶 Foot Neuropathy Specialist Care</h3>
+      <p>Your feet carry your whole body — we specialize in tingling feet relief and lower limb neuropathy care to keep you moving pain-free.</p>
+    </div>
+    <div class="service-card">
+      <h3>⚖️ Balance Improvement Therapy</h3>
+      <p>Neuropathy affects your stability. Our balance improvement therapy strengthens sensory feedback so you walk with confidence again.</p>
+    </div>
+    <div class="service-card">
+      <h3>🏃 Mobility Improvement Program</h3>
+      <p>Customized movement therapy and nerve health restoration exercises that reduce pain and restore your freedom to move naturally.</p>
+    </div>
+    <div class="service-card">
+      <h3>🦵 Lower Limb Neuropathy Care</h3>
+      <p>Specialized treatment for numbness in legs, burning sensation, and weakness affecting your lower extremities and daily function.</p>
+    </div>
+    <div class="service-card">
+      <h3>💊 Pain Management for Neuropathy</h3>
+      <p>We combine medication management, interventional therapies, and lifestyle guidance to deliver effective, sustainable pain relief.</p>
+    </div>
+    <div class="service-card">
+      <h3>🧬 Sensory Nerve Restoration</h3>
+      <p>Advanced sensory nerve restoration techniques help you regain the ability to feel temperature, touch, and pressure normally again.</p>
+    </div>
+    <div class="service-card">
+      <h3>🌿 Comprehensive Nerve Care</h3>
+      <p>From diagnosis to recovery, we manage every aspect of your nerve health under one roof — your true top pain control clinic.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why-us">
+  <h2>Why Patients Choose Us as the Best Pain Control Clinic in the Bronx</h2>
+  <p>When nerve pain impacts your quality of life, you need a team that combines clinical expertise with genuine compassion. Here's what sets us apart:</p>
+
+  <div class="why-box">
+    <ul class="styled">
+      <li><strong>Advanced Nerve Healing Technology:</strong> We use the latest diagnostic tools and treatment modalities to accelerate your recovery.</li>
+      <li><strong>Patient-Centered Approach:</strong> Every treatment plan starts with your story, your symptoms, and your goals.</li>
+      <li><strong>Proven Results:</strong> Our patients experience measurable improvements in pain levels, mobility, and nerve function.</li>
+      <li><strong>Convenient Bronx Location:</strong> Easily accessible at 180 E 156th St, Ste 104, Bronx, NY 10451 — serving the entire South Bronx community.</li>
+      <li><strong>Trusted Specialists:</strong> Our physicians bring decades of combined experience in peripheral nerve management and chronic nerve pain solutions.</li>
+      <li><strong>Holistic Nerve Health Restoration:</strong> We address the whole person — not just the diagnosis.</li>
+    </ul>
+  </div>
+
+  <p style="margin-top:20px;">You don't have to accept nerve pain as your new normal. Our <strong>nerve stimulation therapy</strong> and <strong>nerve regeneration treatment</strong> programs have helped hundreds of Bronx residents reclaim their lives.</p>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+  <h2>Visit Our Pain Control Clinic in Bronx, NY</h2>
+  <p>We're conveniently located in the heart of the South Bronx, making expert neuropathy care accessible to every neighborhood across the borough and beyond.</p>
+
+  <div class="location-wrap">
+   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3019.231158964065!2d-73.923782!3d40.822886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2f547df5794b5%3A0xde0ee77d2573e06e!2sNeuropathy%20Treatment%20Doctor%20Bronx!5e0!3m2!1sen!2s!4v1776081568211!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div class="contact-info">
+      <h3>Contact & Hours</h3>
+      <p><strong>📍 Address:</strong><br>180 E 156th St, Ste 104<br>Bronx, NY 10451</p>
+      <p><strong>📞 Phone:</strong><br><a href="tel:7185504871">718-550-4871</a></p>
+      <p><strong>🌐 Website:</strong><br><a href="https://www.neuroinjuryspecialists.com/nerve-pain/neuropathy" target="_blank">neuroinjuryspecialists.com</a></p>
+      <p><strong>🕐 Hours:</strong><br>Mon – Fri: 9:00 AM – 5:00 PM<br>Sat: By Appointment</p>
+      <br>
+      <a href="tel:7185504871" class="cta-btn" style="display:inline-block; text-decoration:none;">📞 Call Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG EMBED -->
+<section id="blog">
+  <h2>Latest from Our Neuropathy Health Blog</h2>
+  <p>Stay informed with expert insights on nerve pain therapy, peripheral nerve management, chronic neuropathy relief, and more from our clinical team.</p>
+  <div class="blog-embed">
+    <iframe src="https://neuropathytreatmentdoctorronx.blogspot.com/" title="Neuropathy Treatment Doctor Bronx Blog"></iframe>
+  </div>
+</section>
+
+<!-- CLOSING CTA -->
+<div class="cta-section">
+  <h2>Take the First Step Toward a Pain-Free Life</h2>
+  <p>You don't have to manage nerve pain alone. Our specialists at <strong>Neuropathy Treatment Doctor Bronx</strong> are ready to build a personalized plan that delivers real, lasting results. Call us today or book your consultation online — your nerve health restoration journey starts now.</p>
+  <a href="tel:7185504871" class="cta-btn">📞 Call 718-550-4871</a>
+  <a href="https://www.neuroinjuryspecialists.com/nerve-pain/neuropathy" class="cta-btn outline" target="_blank">Book Online Today</a>
+
+  <div class="closer" style="max-width:700px; margin:36px auto 0; text-align:left;">
+    If nerve pain is already affecting your balance, your sleep, and your ability to enjoy the activities you love — what's stopping you from calling the <strong>Top Pain Control Clinic in the Bronx</strong> today?
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>Neuropathy Treatment Doctor Bronx</strong> | 180 E 156th St, Ste 104, Bronx, NY 10451 | <a href="tel:7185504871">718-550-4871</a></p>
+  <p style="margin-top:8px;"><a href="https://www.neuroinjuryspecialists.com/nerve-pain/neuropathy" target="_blank">www.neuroinjuryspecialists.com</a> &nbsp;|&nbsp; © 2026 Neuropathy Treatment Doctor Bronx. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
